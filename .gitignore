@@ -1,0 +1,22 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Secrets
+.streamlit/secrets.toml
+.env
+
+# IDE
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Large datasets
+dataset/
+datasets/
